@@ -11,3 +11,13 @@
 | [HU-007](#hu-007---) | Get key number 5 |  |
 | [HU-008](#hu-008---) | Complete level 5 | |
 | [HU-009](#hu-009---) | Unlock level 6 ||
+---
+
+
+
+***
+
+## HU-001 - Access to level 5
+|Name|Access to level 5|
+--|--
+|Users History| HU-001
