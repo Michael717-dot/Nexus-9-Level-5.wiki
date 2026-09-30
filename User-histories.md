@@ -64,3 +64,28 @@ goal and start the challenges.|
 |Esteemed||
 |Small||
 |Testable||
+
+
+***
+
+## HU-003 - 
+|Name||
+--|--
+|User History| HU-002
+|Description||
+|Acceptance criteria||
+|Error Cases||
+|Mockups|  | 
+|Autor ||
+
+### Review
+
+|Criterio|Comentario|
+|----|------------|
+|Complete||
+|Consistent||
+|Negotiable||
+|Valuable||
+|Esteemed||
+|Small||
+|Testable||
