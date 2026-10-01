@@ -48,7 +48,6 @@ PONER IMAGEN AQUI
 
 ***
 
-PONER IMAGEN AQUI
-
+<img width="1295" height="832" alt="activity diagram" src="https://github.com/user-attachments/assets/a200bdc5-82bb-4724-a269-94605c2f7372" />
 
 ***
