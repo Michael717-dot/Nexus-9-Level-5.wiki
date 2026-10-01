@@ -2,12 +2,12 @@
 
 | HISTORY | DESCRIPTION | RESPONSABLE |
 |--------|------------|-------------|
-| [HU-001](#hu-001---) | Start level 5 and interact with NEXUS |  |
-| [HU-002](#hu-002---) | Solve number sequence |  |
-| [HU-003](#hu-003---) | Solve logical condition |  |
-| [HU-004](#hu-004---) | Solve the loop challenge |  |
-| [HU-005](#hu-005---) | Enter the final code |  |
-| [HU-006](#hu-006---) | Complete level 5 and obtain key 5 |  |
+| [HU-001](#HU-001---) | Start level 5 and interact with NEXUS |  |
+| [HU-002](#HU-002---) | Solve number sequence |  |
+| [HU-003](#HU-003---) | Solve logical condition |  |
+| [HU-004](#HU-004---) | Solve the loop challenge |  |
+| [HU-005](#HU-005---) | Enter the final code |  |
+| [HU-006](#HU-006---) | Complete level 5 and obtain key 5 |  |
 
 ---
 
