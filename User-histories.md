@@ -71,7 +71,7 @@ goal and start the challenges.|
 ## HU-003 - 
 |Name||
 --|--
-|User History| HU-002
+|User History| HU-003-
 |Description||
 |Acceptance criteria||
 |Error Cases||
