@@ -140,7 +140,7 @@
 --|--
 |User History| HU-006
 |Description|As a player, I want to complete all Level 5 challenges and obtain Key 5 so that I can finish the level and continue to Level 6.|
-|Acceptance criteria|-Key 5 must only be awarded after all four challenges have been completed.<br>-The system must display a confirmation that Level 5 has been completed.<br>-The system must display that Key 5 has been obtained.<br>-The completion state of Level 5 must be recorded.<br>-Key 5 must be recorded as obtained.<br>-The game must leave the Level 6 progression available according to the project's overall flow. |
+|Acceptance criteria|-Key 5 must only be awarded after all four challenges have been completed.<br>-The system must display a confirmation that Level 5 has been completed.<br>-The system must display that Key 5 has been obtained.<br>-The completion state of Level 5 must be recorded.<br>-Key 5 must be recorded as obtained.|
 |Error Cases|-Key 5 must not be awarded if any challenge remains incomplete.<br>-Key 5 must not be awarded if the final code is incorrect.<br>-If the completion state cannot be recorded, the system must display an error message.<br>-Level 6 must not become available through the Level 5 completion flow if Level 5 was not successfully completed|
 |Autor ||
 
