@@ -2,29 +2,26 @@
 
 | HISTORY | DESCRIPTION | RESPONSABLE |
 |--------|------------|-------------|
-| [HU-001](#hu-001---) | Access to level 5 |  |
-| [HU-002](#hu-002---) | NEXUS introduction |  |
-| [HU-003](#hu-003---) | Solve number sequence |  |
-| [HU-004](#hu-004---) | Solve logic condition |  |
-| [HU-005](#hu-005---) | Resolve an infinite loop |  |
-| [HU-006](#hu-006---) | Enter the final code |  |
-| [HU-007](#hu-007---) | Get key number 5 |  |
-| [HU-008](#hu-008---) | Complete level 5 | |
-| [HU-009](#hu-009---) | Unlock level 6 ||
+| [HU-001](#hu-001---) | Start level 5 and interact with NEXUS |  |
+| [HU-002](#hu-002---) | Solve number sequence |  |
+| [HU-003](#hu-003---) | Solve logical condition |  |
+| [HU-004](#hu-004---) | Solve the loop challenge |  |
+| [HU-005](#hu-005---) | Enter the final code |  |
+| [HU-006](#hu-006---) | Complete level 5 and obtain key 5 |  |
+
 ---
 
 
 
 ***
 
-## HU-001 - Access to level 5
-|Name|Access to level 5|
+## HU-001 - Start level 5 and interact with NEXUS
+|Name|Start level 5 and interact with NEXUS|
 --|--
 |Users History| HU-001
-|Description|As a player, I want to reach Level 5 after completing Level 4, so I can continue through the escape room and reach the NEXUS Core.|
-|Acceptance criteria|-Level 5 must become available once Level 4 is completed.<br>-The screen must identify the level as “Level 5 — The Core.”<br>-The level’s main screen must be displayed.<br>-The player must be able to begin interacting with NEXUS.|
-|Error cases|-If Level 4 has not been completed, Level 5 must remain locked.<br>-If an error occurs while loading the screen, an error message must be displayed, and an incomplete state must be prevented. |
-| Mockups |<img width="1054" height="485" alt="Captura de pantalla 2026-09-30 183418" src="https://github.com/user-attachments/assets/28e7686e-bd27-47f6-8cec-4c8127ccc00e" />|
+|Description|As a player, I want to start Level 5 and interact with NEXUS so that I can understand the objective of the level and begin the challenges.|
+|Acceptance criteria|-When Level 5 starts, the main level screen must be displayed.<br>-NEXUS must display an introductory dialogue.<br>-The dialogue must briefly explain the objective of the level.<br>-The player must be able to advance the dialogue using a button.<br>-After the introduction is completed, the first challenge must become available.<br>-The player must not be able to start a challenge before completing the NEXUS introduction|
+|Error cases|-If the NEXUS dialogue cannot be loaded, an error message must be displayed.<br>-If an error occurs while starting the level, the system must display a message indicating that Level 5 could not be started.<br>-The player must not be left in a state where they cannot continue. |
 |Autor | |
 
 ### Review
@@ -42,20 +39,18 @@
 
 ***
 
-## HU-002 - NEXUS introduction
-|Name|NEXUS introduction|
+## HU-002 - Solve the Number Sequence Challenge
+|Name|Solve the Number Sequence Challenge|
 --|--
 |User History| HU-002
-|Description|As a player, I want to receive an introduction from NEXUS upon entering the level, to learn about the
-goal and start the challenges.|
-|Acceptance criteria|-NEXUS must display an introductory message.<br>-The player must be able to advance the dialogue using a button.<br>-The dialogue       must indicate that challenges lie ahead.<br>-Upon finishing the introduction, the first challenge can be started.|
-|Error Cases|-If the dialogue fails to load, an error message must be shown.<br>-The player must not become stuck or locked in the dialogue.|
-|Mockups|<img width="1054" height="485" alt="Captura de pantalla 2026-09-30 183418" src="https://github.com/user-attachments/assets/28e7686e-bd27-47f6-8cec-4c8127ccc00e" /> | 
+|Description|As a player, I want to solve the number sequence 2, 4, 6, 8, ? so that I can complete the first challenge.|
+|Acceptance criteria|-The sequence 2, 4, 6, 8, ? must be displayed.<br>-The player must be able to select or enter an answer.<br>-The answer 10 must be accepted as correct.<br>-A correct answer must mark the challenge as completed.<br>-The next challenge must become available after a correct answer.|
+|Error Cases|-An answer different from 10 is not considered incorrect.<br>-An incorrect answer must not complete the challenge.<br>-The player must be able to try again after an incorrect answer. | 
 |Autor ||
 
 ### Review
 
-|Criterio|Comentario|
+|Criterio|Comment|
 |----|------------|
 |Complete||
 |Consistent||
@@ -68,19 +63,90 @@ goal and start the challenges.|
 
 ***
 
-## HU-003 - 
-|Name||
+## HU-003 - Solve the Logical Condition Challenge
+|Name|Solve the Logical Condition Challenge|
 --|--
-|User History| HU-003-
-|Description||
-|Acceptance criteria||
-|Error Cases||
-|Mockups|  | 
+|User History| HU-003|
+|Description|As a player, I want to analyze a logical condition to determine whether the door opens and complete the second challenge.|
+|Acceptance criteria|-The condition must be displayed: if (10 > 5) { AbrirPuerta(); }.<br>The player must have the options Yes and No.<br>-The option Yes must be accepted as correct.<br>-A correct answer must mark the challenge as completed.<br>-The next challenge must become available after a correct answer.|
+|Error Cases|-Selecting No must be considered incorrect.<br>-An incorrect answer must not complete the challenge.<br>-The player must be able to try again. |
 |Autor ||
 
 ### Review
 
-|Criterio|Comentario|
+|Criterio|Comment|
+|----|------------|
+|Complete||
+|Consistent||
+|Negotiable||
+|Valuable||
+|Esteemed||
+|Small||
+|Testable||
+
+
+***
+
+## HU-004 - Solve the Loop Challenge
+|Name|Solve the Loop Challenge|
+--|--
+|User History| HU-004|
+|Description|As a player, I want to analyze a loop and determine how many times an action is executed so that I can complete the third challenge.|
+|Acceptance criteria|-The code or loop required by the challenge must be displayed.<br>-The player must be able to select or enter the number of executions.<br>-The answer 3 must be accepted as correct.<br>-A correct answer must mark the challenge as completed.<br>-The final code challenge must become available after a correct answer.|
+|Error Cases|-A number different from 3 is not considered incorrect.<br>-An incorrect answer must not complete the challenge.<br>-The player must be able to try again.|
+|Autor ||
+
+### Review
+
+|Criterio|Comment|
+|----|------------|
+|Complete||
+|Consistent||
+|Negotiable||
+|Valuable||
+|Esteemed||
+|Small||
+|Testable||
+
+
+***
+
+## HU-005 - Enter the Final Code
+|Name|Enter the Final Code|
+--|--
+|User History| HU-005|
+|Description|As a player, I want to enter the final code obtained from the previous challenges so that I can complete the final challenge.|
+|Acceptance criteria|-The final code panel must become available after completing the previous challenges.<br>-The player must be able to enter a numeric code.<br>-The code 1013 must be accepted as correct.<br>-A correct code must complete the final challenge.<br>-After entering the correct code, the system must start the Level 5 completion process.|
+|Error Cases|-The  secret code 1013 is rejected.<br>-An incorrect code must not complete the level.<br>-The player is not able to try again. |
+|Autor ||
+
+### Review
+
+|Criterio|Comment|
+|----|------------|
+|Complete||
+|Consistent||
+|Negotiable||
+|Valuable||
+|Esteemed||
+|Small||
+|Testable||
+
+
+***
+
+## HU-006 - Complete Level 5 and Obtain Key 5
+|Name|Complete Level 5 and Obtain Key 5|
+--|--
+|User History| HU-006
+|Description|As a player, I want to complete all Level 5 challenges and obtain Key 5 so that I can finish the level and continue to Level 6.|
+|Acceptance criteria|-Key 5 must only be awarded after all four challenges have been completed.<br>-The system must display a confirmation that Level 5 has been completed.<br>-The system must display that Key 5 has been obtained.<br>-The completion state of Level 5 must be recorded.<br>-Key 5 must be recorded as obtained.<br>-The game must leave the Level 6 progression available according to the project's overall flow. |
+|Error Cases|-Key 5 must not be awarded if any challenge remains incomplete.<br>-Key 5 must not be awarded if the final code is incorrect.<br>-If the completion state cannot be recorded, the system must display an error message.<br>-Level 6 must not become available through the Level 5 completion flow if Level 5 was not successfully completed|
+|Autor ||
+
+### Review
+
+|Criterio|Comment|
 |----|------------|
 |Complete||
 |Consistent||
