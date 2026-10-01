@@ -50,9 +50,3 @@ PONER IMAGEN AQUI
 
 
 ***
-
-### **Class Diagram**
-
-* Description:
-
-* Objective:
