@@ -1,13 +1,12 @@
 ### **Deployment Diagram**
 
-* Description:
+* Description: This diagram represents the physical deployment and infrastructure architecture for executing Level 5: The NEXUS Core within SIEAC. It maps the complete data flow starting from the player's mobile device (where the Flutter app renders Luna's UI interface and manages local logic for Puzzles 1 through 4), routing through the network infrastructure over HTTPS/443, to the central Dockerized VPS server hosting the Level 5 Controller for remote validation of puzzle solutions and the final 1013 security code, and ultimately persisting player state and timestamps into the dedicated PostgreSQL database server (Port 5432).
 
-* Objective:
-
+* Objective: To specify the deployment topology and infrastructure requirements for Level 5, establishing a clear separation of concerns between the mobile client and remote backend services, while defining the necessary communication protocols (HTTPS and TCP) and network ports required to validate puzzle progress, manage key inventory, and securely log player completion times in real-time
 
 ***
 
-PONER LA IMAGEN DEL DIAGRAMA AQUI
+<img width="622" height="896" alt="SIEAC_deployment_diagram_EN drawio" src="https://github.com/user-attachments/assets/84907b8b-0ba9-46ae-a853-3ab0af7190e7" />
 
 ***
 
@@ -23,12 +22,16 @@ PONER IMAGEN AQUI
 
 ### **Component Diagram**
 
-* Description:
-* Objective:
+* Description: It shows the internal structure of Level 5 as independent software pieces and the interfaces that connect them. The Level 5 Screen communicates with the Coordinator, which manages the four puzzles through a single shared interface (IPuzzle). The puzzles update the Local State Manager (keys from 0/5 to 5/5), which saves progress in Local Storage. When validation is needed, the Mobile HTTP Client (Dio) uses the IValidation interface of the Level 5 Controller, which validates puzzles 1 to 4 and code 1013, and queries the SIEAC database through the Data Access Module.
+
+* Objective: To document how the Level 5 code is organized, with a separate responsibility for each component. It serves as a guide for building and testing it: the puzzles are interchangeable because they share the same interface, and the state of the keys lives in a single place.
 
 ***
-PONER IMAGEN AQUI
+<img width="647" height="758" alt="SIEAC_level5_component_diagram_EN drawio" src="https://github.com/user-attachments/assets/fc2274b7-aaa0-4983-b658-803e3808c8c0" />
+
 ***
+
+
 
 ### **Class Diagram**
 
