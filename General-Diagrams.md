@@ -12,11 +12,13 @@
 
 ### **General Arquitecture**
 
-* Description:
-* Objective:
+* Description:This General architecture diagram illustrates the three-tiered software system of the K-9 Escape Room platform, comprising the Presentation Layer (Flutter application), Business Logic Layer (SIEAC API Backend), and Data Layer (PostgreSQL Database). It maps out the structural breakdown of client-side components, data flow via REST API, backend controllers, and database entities to show how user actions and level progression interact across the entire stack.
+
+* Objective:The main objective of this diagram is to provide a clear, high-level blueprint of the system's structural organization and component communication for developers and stakeholders. It serves to streamline system integration, clarify data dependencies between the mobile interface and backend services, and facilitate efficient maintenance and future scalability.
 
 ***
-PONER IMAGEN AQUI
+<img width="1080" height="987" alt="WhatsApp Image 2026-10-01 at 10 45 57 AM" src="https://github.com/user-attachments/assets/85495ceb-c564-4a74-bdb6-35bd0c73cd8a" />
+
 
 ***
 
