@@ -41,12 +41,12 @@
 * Description:
 The diagram shows the class and component structure of a video game system. It centralizes the logic in the main controller (GameController), which manages the game state, loads levels and puzzles (Level, Puzzle), and handles interaction with a character (DogCharacter). It also manages player sessions and their tokens (PlayerSession, TokenService), recording progress in GameProgress, which is synchronized via ApiService for persistent storage in a PostgreSQL database.
 
-Objective:
-Structure the object-oriented architecture to control the game flow, manage user sessions, update level/puzzle progress, and synchronize this information with an external database via an API service
 * Objective:
+Structure the object-oriented architecture to control the game flow, manage user sessions, update level/puzzle progress, and synchronize this information with an external database via an API service
+
 
 ***
-PONER IMAGEN AQUI
+
 
 ***
 
