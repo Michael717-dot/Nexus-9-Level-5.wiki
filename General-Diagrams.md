@@ -36,8 +36,13 @@
 
 
 ### **Class Diagram**
+<img width="1582" height="925" alt="SIEAC_diagrama_clases_estructura_UML (1) drawio (1)" src="https://github.com/user-attachments/assets/4132ce41-eada-4094-87e6-c07354f3594d" />
 
 * Description:
+The diagram shows the class and component structure of a video game system. It centralizes the logic in the main controller (GameController), which manages the game state, loads levels and puzzles (Level, Puzzle), and handles interaction with a character (DogCharacter). It also manages player sessions and their tokens (PlayerSession, TokenService), recording progress in GameProgress, which is synchronized via ApiService for persistent storage in a PostgreSQL database.
+
+Objective:
+Structure the object-oriented architecture to control the game flow, manage user sessions, update level/puzzle progress, and synchronize this information with an external database via an API service
 * Objective:
 
 ***
