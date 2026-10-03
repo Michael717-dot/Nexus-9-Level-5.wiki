@@ -52,9 +52,20 @@ Structure the object-oriented architecture to control the game flow, manage user
 
 ### **Activity Diagram**
 
-* Description:  
+* Description: This diagram is structured using three swimlanes to separate responsibilities among the main components:
+Luna (The Dog): Represents player-driven actions, such as entering the core area, submitting answers for each puzzle, and obtaining the final reward.
 
-* Objective:
+NEXUS (AI/NPC): Represents the game's interactive AI, responsible for appearing, presenting four sequential logic/programming puzzles (sequences, conditionals, loops, and direct code entry), and delivering narrative dialogue upon success.
+
+Core System: Handles background game logic, including evaluating inputs against decision nodes, triggering retry loops on incorrect answers, generating rewards, and saving player progress.   
+
+Workflow Summary:
+Initiation: Luna enters the NEXUS Core, prompting NEXUS to appear.
+Puzzle Challenges: NEXUS presents four consecutive challenges (Sequence, Condition, Loop, and Code).
+Validation Loops: The Core System checks each answer provided by Luna. An incorrect response loops back to the input step, while a correct response advances to the next puzzle.
+Resolution: After solving all four puzzles, NEXUS delivers concluding dialogue, the Core System saves progress and generates a reward, and Luna acquires KEY 5 to finish the level.
+
+* Objective: The primary objective of this activity diagram is to model the interactive gameplay logic and execution flow for Level 5: The Core of Nexus. It defines the step-by-step sequential interactions between the player character (Luna), the non-player character/AI (NEXUS), and the backend logic (Core System) as the player solves a series of programming and logic puzzles to earn Key 5 and save progress.
 
 ***
 
